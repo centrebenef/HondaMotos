@@ -1,0 +1,65 @@
+[
+  {
+    "name": "CBR1000RR-R Fireblade SP",
+    "category": "Sport",
+    "image": "assets/cbr1000rr-r-fireblade.png",
+    "source": "https://moto.honda.fr/motorcycles/range/super-sport/cbr1000rr-r-fireblade/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/supersports/cbr1000rr-r/cbr1000rr-r_sp_2027/r-430_ignition_red/27YM_CBR1000RR-R%20SP_Red_RHS.png"
+  },
+  {
+    "name": "CBR650R",
+    "category": "Sport",
+    "image": "assets/cbr650r.png",
+    "source": "https://moto.honda.fr/motorcycles/range/super-sport/cbr650r/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/supersports/cbr650r/cbr650r_2026/r-380_grand_prix_red/26YM_CBR650R_R-380_GrandPrixRed_Studio_RHS.png"
+  },
+  {
+    "name": "CB1000 Hornet",
+    "category": "Routière",
+    "image": "assets/cb1000-hornet.png",
+    "source": "https://moto.honda.fr/motorcycles/range/street/cb1000-hornet/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/street/cb1000_hornet/cb1000_hornet_2025/nh-c64m_matte_iridium_grey_metallic/25YM_Hornet-1000_Studio_MAT-IRIDIUM-GRAY-METALLIC_RHS.png"
+  },
+  {
+    "name": "CB750 Hornet",
+    "category": "Routière",
+    "image": "assets/cb750-hornet.png",
+    "source": "https://moto.honda.fr/motorcycles/range/street/hornet/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/street/cb750_hornet/cb750_hornet_ec_35kw_2027/nh-c52m_gunmetal_black_metallic/27YM_CB750_HORNET_E-Clutch_GUNMETAL%20BLACK%20METALLIC_RHS.png"
+  },
+  {
+    "name": "CB500 Hornet",
+    "category": "Routière",
+    "image": "assets/cb500-hornet.png",
+    "source": "https://moto.honda.fr/motorcycles/range/street/cb500-hornet/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/street/cb500_hornet/cb500_hornet_2026/nh-b01_graphite_black/K002_26YM_CB500HORNET_MT_NH-B01_GraphiteBlack_RhSide.png"
+  },
+  {
+    "name": "CRF1100L Africa Twin",
+    "category": "Tout-terrain",
+    "image": "assets/crf1100l-africa-twin.png",
+    "source": "https://moto.honda.fr/motorcycles/range/adventure/crf1100l-africa-twin/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/adventure/crf1100l_at/crf1100l_at_mt_2026/r-380_grand_prix_red/26YM_CRF1100L_L1_MT_R-380_GrandPrixRed_RHS.png"
+  },
+  {
+    "name": "Forza 750",
+    "category": "Scooter",
+    "image": "assets/forza-750.png",
+    "source": "https://moto.honda.fr/motorcycles/range/scooter/forza-750/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/scooter/forza_750/forza_750_2026/nh-a86m_matte_ballistic_black_metallic/26YM_FORZA750_NH-A86M_MAT%20BALLISTIC_BLACK_METALLIC_RHS.png"
+  },
+  {
+    "name": "PCX125",
+    "category": "Scooter",
+    "image": "assets/pcx125.png",
+    "source": "https://moto.honda.fr/motorcycles/range/scooter/pcx-125/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/scooter/pcx/pcx125_2025/pb-426p_pearl_darl_ash_blue_two/25YM_PCX-125_ED_Studio_Disk_PEARL-DARK-ASH-BLUE-2_RHS.png"
+  },
+  {
+    "name": "CRF300L",
+    "category": "Tout-terrain",
+    "image": "assets/crf300l.png",
+    "source": "https://moto.honda.fr/motorcycles/range/adventure/crf300l/overview.html",
+    "assetSource": "https://moto.honda.fr/content/dam/central/motorcycles/colour-picker/adventure/crf300l/crf300l_2025/r-292r_extreme_red/25YM_CRF300L_EXTREME-RED_R-292R_RHS.png"
+  }
+]

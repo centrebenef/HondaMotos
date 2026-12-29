@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+page.html
+scan.py
+scan_assets.py
+fetch.py
+repair_assets.py
+final_assets.py
